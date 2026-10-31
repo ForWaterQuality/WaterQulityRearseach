@@ -1,0 +1,22 @@
+{
+  "version": "v53-2026-10-09",
+  "model_params": {
+    "n_components": 10,
+    "scale": false,
+    "max_iter": 500,
+    "tol": 1e-06,
+    "copy": true
+  },
+  "original_XGB_params": {
+    "n_estimators": 500,
+    "max_depth": 3,
+    "learning_rate": 0.03,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 3,
+    "reg_alpha": 0.1,
+    "reg_lambda": 5,
+    "objective": "reg:squarederror",
+    "random_state": 42
+  }
+}

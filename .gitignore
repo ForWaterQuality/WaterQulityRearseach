@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+releases/
+studies/
+*.bundle
+*.lock
+*.npz
+*.json.gz
